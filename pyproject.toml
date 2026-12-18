@@ -5,7 +5,7 @@ build-backend = "uv_build"
 [project]
 name = "notnews"
 version = "0.4.0"
-description = "Predict Soft News"
+description = "Classify news stories as hard or soft news, and by topic, from text or URL (US and UK models)"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -13,7 +13,14 @@ authors = [
     {name = "Suriyan Laohaprapanon", email = "suriyant@gmail.com"},
     {name = "Gaurav Sood"}
 ]
-keywords = ["soft news", "classification", "machine learning"]
+keywords = [
+    "soft news",
+    "hard news",
+    "news classification",
+    "text classification",
+    "url classification",
+    "machine learning",
+]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
@@ -21,7 +28,9 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Topic :: Scientific/Engineering :: Information Analysis",
     "Topic :: Software Development :: Libraries :: Python Modules",
-    "Topic :: Utilities"
+    "Topic :: Utilities",
+    "Intended Audience :: Science/Research",
+    "Topic :: Sociology"
 ]
 requires-python = ">=3.13"
 dependencies = [
@@ -75,6 +84,7 @@ Homepage = "https://github.com/notnews/notnews"
 Repository = "https://github.com/notnews/notnews"
 Documentation = "https://notnews.github.io/notnews/"
 "Bug Tracker" = "https://github.com/notnews/notnews/issues"
+Changelog = "https://github.com/notnews/notnews/blob/master/CHANGELOG.md"
 
 [project.scripts]
 notnews = "notnews.cli:cli"
