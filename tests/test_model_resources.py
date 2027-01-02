@@ -1,11 +1,14 @@
 """Contracts for published notnews assets."""
 
-from pathlib import Path
+from typing import TYPE_CHECKING
 from unittest.mock import patch
 
 import pytest
 
 from notnews._resources import ASSET_FILES, HF_REPO, HF_REVISION, resolve_asset
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 
 def test_local_override_avoids_network(
