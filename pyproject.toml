@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "notnews"
-version = "0.4.0"
+version = "0.5.0"
 description = "Classify news stories as hard or soft news, and by topic, from text or URL (US and UK models)"
 readme = "README.md"
 license = "MIT"

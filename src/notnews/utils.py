@@ -121,11 +121,12 @@ def fetch_web_content(url: str, timeout: int = 10) -> str | None:
         Extracted and cleaned text content, or None if fetching fails or
         content is too short (< 100 characters).
 
-    Example:
-        >>> import notnews
-        >>> content = notnews.fetch_web_content("https://example.com")
-        >>> if content:
-        ...     print(f"Extracted {len(content)} characters")
+    With network access::
+
+        import notnews
+        content = notnews.fetch_web_content("https://example.com")
+        if content:
+            print(f"Extracted {len(content)} characters")
     """
     try:
         # Validate URL
