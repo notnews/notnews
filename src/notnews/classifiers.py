@@ -91,7 +91,8 @@ def classify_by_url(
         >>> import notnews
         >>> df = pd.DataFrame({"url": ["cnn.com/politics/election", "espn.com/sports/football"]})
         >>> result = notnews.classify_by_url(df, region="us")
-        >>> print(result[["url", "hard_news", "soft_news"]])
+        >>> result[["hard_news", "soft_news"]].fillna(0).values.tolist()
+        [[1, 0], [0, 1]]
     """
     if url_col not in df.columns:
         raise ValueError(f"Column '{url_col}' not found in DataFrame")
@@ -144,7 +145,8 @@ def predict_soft_news(
         >>> import notnews
         >>> df = pd.DataFrame({"text": ["Election coverage from Washington", "Celebrity wedding photos"]})
         >>> result = notnews.predict_soft_news(df, region="us")
-        >>> print(result[["text", "prob_soft_news_us"]])
+        >>> result["prob_soft_news_us"].round(3).tolist()
+        [0.208, 0.687]
     """
     if text_col not in df.columns:
         raise ValueError(f"Column '{text_col}' not found in DataFrame")

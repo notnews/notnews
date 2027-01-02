@@ -289,14 +289,15 @@ def classify_with_llm(
     Raises:
         ValueError: If text_col not found in DataFrame or provider not supported.
 
-    Example:
-        >>> import pandas as pd
-        >>> import notnews
-        >>> df = pd.DataFrame({
-        ...     "text": ["Election results announced", "Celebrity wedding"]
-        ... })
-        >>> result = notnews.classify_with_llm(df, provider="claude")
-        >>> print(result[["text", "llm_category"]].head())
+    Set ANTHROPIC_API_KEY before running this paid example::
+
+        import pandas as pd
+        import notnews
+        df = pd.DataFrame({
+            "text": ["Election results announced", "Celebrity wedding"]
+        })
+        result = notnews.classify_with_llm(df, provider="claude")
+        print(result[["text", "llm_category"]].head())
     """
     # Validate inputs
     if text_col not in df.columns:

@@ -91,10 +91,10 @@ uv add notnews
 
 ### Requirements
 
-- **Python:** 3.11, 3.12, or 3.13
+- **Python:** 3.14 or later
 - **Core:** pandas, numpy, pyarrow
 - **Web:** requests, beautifulsoup4
-- **CLI:** click 8.0+
+- **CLI:** click 8.4.2+
 - **Optional:** anthropic, openai (for LLM classification)
 
 ### LLM Setup

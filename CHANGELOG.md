@@ -7,7 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-- Support Anthropic SDK 1.x by omitting its removed temperature parameter.
+## [0.5.0] - 2027-01-02
+
+- Require Python 3.14 or later. Python 3.13 users can stay on 0.4.0.
+- Reject malformed model coefficient arrays before prediction.
+
+- Omit the temperature parameter when calling Claude with the Anthropic SDK.
 - Replace the retired Claude Haiku 3 default with Claude Haiku 4.5.
 
 ## [0.4.0] - 2026-08-16
